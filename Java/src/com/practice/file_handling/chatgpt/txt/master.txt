@@ -1,0 +1,7 @@
+Hello! My name is Arun, and I am learning programming in 2026. I enjoy solving problems using Java,
+Python, and Rust. My goal is to become a skilled software developer. I practice coding for 2 hours
+daily, solve 5 problems, and build 3 projects. Programming is fun @ exciting # challenging!
+
+Every day, I learn something new.
+I believe that consistency leads to success.
+Let's code and achieve our dreams!

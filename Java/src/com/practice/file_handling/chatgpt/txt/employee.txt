@@ -1,0 +1,4 @@
+Vishva,15000
+Shyam,20000
+vijay,25000
+lalitha,30000

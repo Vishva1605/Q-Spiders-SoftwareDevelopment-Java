@@ -1,0 +1,4 @@
+List of Employees Earning Less than 30000
+ID : 3 || Name : lalitha || Salary : 20000.0
+ID : 4 || Name : srinivasan || Salary : 25000.0
+ID : 5 || Name : akash || Salary : 12000.0

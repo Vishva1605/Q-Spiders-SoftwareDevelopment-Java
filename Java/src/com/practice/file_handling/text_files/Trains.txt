@@ -1,0 +1,45 @@
+
+
+				MGR Central Passengers Report
+
+Train_No : 1001 || Source : Chidambaram || Destination : MGR Central
+
+Name : Rahul Verma || Contact : 9988776655 || Gender : Male || Fine : 1000.RS
+Name : Pooja Nair || Contact : 9654321870 || Gender : Female || Fine : 1000.RS
+Name : Rohan Das || Contact : 9384998871 || Gender : Male || Fine : 1000.RS
+Total Fine Amount Collected in Train_no : 1001 is RS.3000
+
+Train_No : 1002 || Source : Bangalore || Destination : MGR Central
+
+Name : Rahul Verma || Contact : 9988776655 || Gender : Male || Fine : 1000.RS
+Name : Pooja Nair || Contact : 9654321870 || Gender : Female || Fine : 1000.RS
+Name : Rohan Das || Contact : 9384998871 || Gender : Male || Fine : 1000.RS
+Total Fine Amount Collected in Train_no : 1002 is RS.3000
+
+Train_No : 1003 || Source : Mumbai || Destination : MGR Central
+
+Name : Rahul Verma || Contact : 9988776655 || Gender : Male || Fine : 1000.RS
+Name : Pooja Nair || Contact : 9654321870 || Gender : Female || Fine : 1000.RS
+Name : Rohan Das || Contact : 9384998871 || Gender : Male || Fine : 1000.RS
+Total Fine Amount Collected in Train_no : 1003 is RS.3000
+
+Total Fine Amount Collected in MGR Central is RS.9000
+
+
+				Egmore Passengers Report
+
+Train_No : 1004 || Source : Chidamaram || Destination : Egmore
+
+Name : Rahul Verma || Contact : 9988776655 || Gender : Male || Fine : 1000.RS
+Name : Pooja Nair || Contact : 9654321870 || Gender : Female || Fine : 1000.RS
+Name : Rohan Das || Contact : 9384998871 || Gender : Male || Fine : 1000.RS
+Total Fine Amount Collected in Train_no : 1004 is RS.3000
+
+Train_No : 1005 || Source : Banglore || Destination : Egmore
+
+Name : Rahul Verma || Contact : 9988776655 || Gender : Male || Fine : 1000.RS
+Name : Pooja Nair || Contact : 9654321870 || Gender : Female || Fine : 1000.RS
+Name : Rohan Das || Contact : 9384998871 || Gender : Male || Fine : 1000.RS
+Total Fine Amount Collected in Train_no : 1005 is RS.3000
+
+Total Fine Amount Collected in Egmore is RS.6000

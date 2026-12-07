@@ -1,0 +1,7 @@
+Ticker NOT BOOKED Passengers list
+[B, 2, 102, F, false]
+[D, 4, 104, M, false]
+[E, 5, 105, M, false]
+[G, 7, 107, M, false]
+[I, 9, 109, M, false]
+[J, 10, 1010, F, false]

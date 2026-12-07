@@ -1,0 +1,3 @@
+hello java
+welcome to file handling
+learning byte stream
