@@ -1,6 +1,6 @@
 # Q-Spiders-SoftwareDevelopment-Java
 
-A personal learning hub tracking everything I learn and practice at **Q-Spiders** — covering Core Java, Data Structures & Algorithms, mini-projects, and problem-solving screenshots.
+A personal learning hub tracking everything I learn and practice at **Q-Spiders** — covering Core Java, Data Structures & Algorithms, mini-projects, problem-solving screenshots, and study notes.
 
 > This repository is actively updated as I learn new concepts, solve coding problems, and build new projects.
 
@@ -12,8 +12,7 @@ A personal learning hub tracking everything I learn and practice at **Q-Spiders*
 | :--- | :--- | :--- |
 | [`Java/`](./Java) | `195` `.java` files across `13` packages | Core Java, OOP, DSA, Java 8, Multithreading, File Handling & `11` mini-projects ([Java README](./Java/README.md)) |
 | [`Q-Spiders-Leetcode/`](./Q-Spiders-Leetcode) | `46` problem folders (`65` screenshots) | LeetCode & Q-Spiders coding problem submission screenshots |
-
-*(Study notes under `NOTES/` are kept locally for now via `.gitignore`.)*
+| [`NOTES/`](./NOTES) | `5` reference files | PDF notes for Core Java, Oracle SQL, Manual Testing & SQL questions |
 
 ---
 
@@ -52,6 +51,13 @@ Contains `46` problem folders (`32` numbered LeetCode problems + `14` Q-Spiders 
 - `ThreeSum`, `UnionOf2SortedArray`
 
 </details>
+
+### 3. [`NOTES/`](./NOTES) — Study Notes & Reference PDFs
+
+- [`java_ref_notes.pdf`](./NOTES/java_ref_notes.pdf) & [`Q-Spider_JavaNotes.pdf`](./NOTES/Q-Spider_JavaNotes.pdf) — Core Java reference notes
+- [`Oracle Sql Notes.pdf`](./NOTES/Oracle%20Sql%20Notes.pdf) — Oracle SQL notes
+- [`Mannual_Testing_Full_Notes.pdf`](./NOTES/Mannual_Testing_Full_Notes.pdf) — Manual Testing notes
+- [`SQL_Questions.jpeg`](./NOTES/SQL_Questions.jpeg) — SQL practice questions reference image
 
 ---
 
