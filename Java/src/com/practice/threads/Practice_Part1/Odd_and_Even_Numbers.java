@@ -1,4 +1,4 @@
-package com.practice.threads.Practice;
+package com.practice.threads.Practice_Part1;
 
 public class Odd_and_Even_Numbers extends Thread{
     String s;

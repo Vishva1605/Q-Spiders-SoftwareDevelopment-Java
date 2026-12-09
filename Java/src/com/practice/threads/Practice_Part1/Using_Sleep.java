@@ -1,4 +1,4 @@
-package com.practice.threads.Practice;
+package com.practice.threads.Practice_Part1;
 
 public class Using_Sleep {
     public static void main(String[] args) {

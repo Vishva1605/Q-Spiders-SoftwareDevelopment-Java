@@ -1,4 +1,4 @@
-package com.practice.threads.Practice;
+package com.practice.threads.Practice_Part1;
 
 public class BankAccount extends Thread{
     int balance = 10000;
