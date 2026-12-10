@@ -1,7 +1,5 @@
 package Basic;
 
-import com.mysql.cj.jdbc.ClientPreparedStatement;
-
 import java.sql.*;
 import java.util.Scanner;
 

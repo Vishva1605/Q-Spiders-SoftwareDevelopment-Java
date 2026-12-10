@@ -1,7 +1,6 @@
 package Basic;
 
-import java.sql.DriverManager;
-import java.sql.SQLException;
+import java.sql.*;
 
 public class Load_or_Register_Driver {
     public static void main(String[] args) {
