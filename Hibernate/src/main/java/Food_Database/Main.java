@@ -7,7 +7,7 @@ import jakarta.persistence.Persistence;
 
 public class Main {
     public static void main(String[] args) {
-        delete(4);
+        delete(1);
     }
     public static void insert(int foodId, String foodName, String category, double price, int quantity, String restaurantName, double rating, boolean availability, String city){
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("food");
@@ -33,11 +33,15 @@ public class Main {
     public static void delete(int id){
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("food");
         EntityManager em = emf.createEntityManager();
+        EntityTransaction et = em.getTransaction();
         Food food = em.find(Food.class,id);
+        et.begin();
         if(food!=null){
             em.remove(food);
+            et.commit();
             System.out.println("Food Deleted");
         }else{
+            et.rollback();
             System.out.println("Id Not Found");
         }
         em.close();
