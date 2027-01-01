@@ -1,23 +1,31 @@
-package Connections.OnetoOne;
+package Connections.OnetoOne.UniDirection;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.EntityTransaction;
 import jakarta.persistence.Persistence;
-import jdk.jshell.PersistentSnippet;
 
-public class UpdatePerson {
+public class Main {
     public static void main(String[] args) {
-        int id = 1;
-        String name = "suresh";
+        Person p = new Person();
+        Aadhar a = new Aadhar();
+        p.setId(1);
+        p.setName("ramesh");
+        p.setAge(21);
+        p.setGender("Male");
+        p.setAadhar(a);
+        a.setAno(292061098983l);
+        a.setFatherName("HariHaran");
+        a.setDob("16-05-2005");
+        a.setPhone(6380651123l);
+        a.setAddress("Chennai");
+
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("aadhar");
         EntityManager em = emf.createEntityManager();
         EntityTransaction et = em.getTransaction();
         et.begin();
-        Person person = em.find(Person.class,id);
-        person.setName(name);
-        person.getAadhar().setFatherName("Srinivasan");
-        em.merge(person);
+        em.persist(a);
+        em.persist(p);
         et.commit();
         System.out.println("Done");
     }

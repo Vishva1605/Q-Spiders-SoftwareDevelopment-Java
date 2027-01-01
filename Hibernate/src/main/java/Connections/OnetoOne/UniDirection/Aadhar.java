@@ -1,4 +1,4 @@
-package Connections.OnetoOne;
+package Connections.OnetoOne.UniDirection;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;

@@ -1,4 +1,4 @@
-package Connections.OnetoOne;
+package Connections.OnetoOne.UniDirection;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
@@ -6,15 +6,15 @@ import jakarta.persistence.Persistence;
 
 import java.util.Scanner;
 
-public class FetchPersonById {
+public class FetchAadharbyano {
     public static void main(String[] args) {
-        System.out.print("Enter Id : ");
-        int id = new Scanner(System.in).nextInt();
+        System.out.print("Enter aNo : ");
+        long ano = new Scanner(System.in).nextLong();
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("aadhar");
         EntityManager em = emf.createEntityManager();
-        Person person = em.find(Person.class,id);
-        if(person!=null){
-            System.out.println(person);
+        Aadhar aadhar = em.find(Aadhar.class,ano);
+        if(aadhar!=null){
+            System.out.println(aadhar);
         }else{
             System.out.println("Not Found");
         }
