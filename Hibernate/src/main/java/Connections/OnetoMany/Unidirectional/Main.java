@@ -1,16 +1,17 @@
 package Connections.OnetoMany.Unidirectional;
 
-import jakarta.persistence.EntityManager;
-import jakarta.persistence.EntityManagerFactory;
-import jakarta.persistence.EntityTransaction;
-import jakarta.persistence.Persistence;
+import jakarta.persistence.*;
 
 import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
     public static void main(String[] args) {
-        insertEmployees();
+//        insertEmployees();
+//        addEmployee(1);
+//        fetchByEmployeeName("vishva");
+//        fetchAllEmployees();
+        updateCompanyEmail(1,"abcdef@gmail.com");
     }
     static void insertEmployees(){
         EntityManagerFactory emf = Persistence.createEntityManagerFactory("one2ManyOne");
@@ -63,6 +64,91 @@ public class Main {
                 et.rollback();
             }
             e.printStackTrace();
+        }
+    }
+
+    static void addEmployee(int companyId){
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("one2ManyOne");
+        EntityManager em = emf.createEntityManager();
+        EntityTransaction et = em.getTransaction();
+        try{
+            et.begin();
+            Company company = em.find(Company.class,companyId);
+            if(company!=null){
+                Employee e = new Employee();
+                e.setName("ramesh");
+                e.setGender("Male");
+                e.setEmail("abcd@gmail.com");
+                e.setPhoneNo(9182871819l);
+                e.setRole(Role.DEVELOPER);
+
+                List<Employee> employeesList = company.getEmployeeList();
+                employeesList.add(e);
+                em.persist(e);
+                et.commit();
+                System.out.println("Employee Added Successfully");
+            }else{
+                System.out.println("Company Id Not Found");
+            }
+        } catch (Exception e) {
+            if(et.isActive()){
+                et.rollback();
+            }
+            e.printStackTrace();
+        } finally {
+            em.close();
+            emf.close();
+        }
+    }
+
+    static void fetchByEmployeeName(String name){
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("one2ManyOne");
+        EntityManager em = emf.createEntityManager();
+        Query query = em.createQuery("SELECT e FROM Employee e WHERE e.name LIKE :name").setParameter("name",name+"%");
+        if(query!=null){
+            List<Employee> employeeList = query.getResultList();
+            for(Employee e : employeeList){
+                System.out.println(e);
+            }
+        }else{
+            System.out.println("No Such Names Found");
+        }
+    }
+    static void fetchAllEmployees() {
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("one2ManyOne");
+        EntityManager em = emf.createEntityManager();
+        Query query = em.createQuery("SELECT e FROM Employee e");
+        if (query != null) {
+            List<Employee> employeeList = query.getResultList();
+            for (Employee e : employeeList) {
+                System.out.println(e);
+            }
+        } else {
+            System.out.println("No Such Names Found");
+        }
+    }
+    static void updateCompanyEmail(int companyId, String email){
+        EntityManagerFactory emf = Persistence.createEntityManagerFactory("one2ManyOne");
+        EntityManager em = emf.createEntityManager();
+        EntityTransaction et = em.getTransaction();
+        try{
+            et.begin();
+            Company company = em.find(Company.class,companyId);
+            if(company!=null){
+                company.setEmail(email);
+                et.commit();
+                System.out.println("Email Updated Successfully");
+            }else{
+                System.out.println("No Company Found");
+            }
+        } catch (Exception e) {
+            if(et.isActive()){
+                et.rollback();
+            }
+            e.printStackTrace();
+        } finally {
+            em.close();
+            emf.close();
         }
     }
 }

@@ -14,7 +14,7 @@ public class Vehicle {
     private double price;
     private String color;
     private int manufacturingYear;
-
+    
     public Vehicle() {}
 
     public Vehicle(int vehicleId, String vehicleName, String brand, String model, String fuelType, double price, String color, int manufacturingYear) {
